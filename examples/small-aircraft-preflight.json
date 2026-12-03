@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/checklist-md/main/schema/checklist-md.schema.json",
+  "kicker": "Fictional aircraft · Aerolark XT-2",
+  "title": "Preflight walkaround",
+  "note": "For illustration only. This is not a real aircraft or a real procedure. Never use it for real flight.",
+  "mode": "do-confirm",
+  "theme": "cockpit",
+  "paper": "a5",
+  "layout": "sheet",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "Cabin",
+      "items": [
+        { "item": "Paperwork on board", "response": "CHECKED" },
+        { "item": "Master switch", "response": "ON" },
+        { "item": "Fuel quantity", "response": "SUFFICIENT", "critical": true },
+        { "item": "Master switch", "response": "OFF" }
+      ]
+    },
+    {
+      "title": "Left wing",
+      "items": [
+        { "item": "Flap and hinges", "response": "SECURE" },
+        { "item": "Fuel sample", "response": "CLEAR", "critical": true },
+        { "item": "Tyre and brake", "response": "GOOD" }
+      ]
+    },
+    {
+      "title": "Nose and engine",
+      "items": [
+        { "item": "Oil level", "response": "IN RANGE", "critical": true },
+        { "item": "Propeller", "response": "NO DAMAGE", "critical": true },
+        { "item": "Air intake", "response": "CLEAR" }
+      ]
+    },
+    {
+      "title": "Right wing and tail",
+      "items": [
+        { "item": "Flap and hinges", "response": "SECURE" },
+        { "item": "Control surfaces", "response": "FREE", "critical": true },
+        { "item": "Tie-downs", "response": "REMOVED" }
+      ]
+    }
+  ],
+  "signoff": ["Name", "Date", "Initials"],
+  "footer": "Illustration only · not for flight use"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "checklist-md",
+  "displayName": "Checklist",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into checklists clear enough to trust. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/checklist-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/checklist-md/",
+  "repository": "https://github.com/isatimur/checklist-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

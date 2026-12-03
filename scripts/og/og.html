@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checklist social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=IBM+Plex+Sans:wght@400&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0f1d2b; color: #fff; font-family: "IBM Plex Sans", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .name { font: 600 26px/1 "IBM Plex Mono", monospace; color: #ffb327; letter-spacing: .04em; }
+  h1 { font-family: "Big Shoulders Display", Impact, sans-serif; font-weight: 900; font-size: 128px; line-height: .88; text-transform: uppercase; }
+  h1 em { font-style: normal; color: #ffb327; }
+  p { font-size: 29px; line-height: 1.3; color: #d7dfe4; max-width: 500px; }
+  .card { position: absolute; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+  .back { width: 380px; right: 56px; top: 36px; transform: rotate(4deg); }
+  .front { width: 300px; right: 360px; top: 190px; transform: rotate(-4deg); }
+  .stripe { position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: repeating-linear-gradient(-45deg, #ffb327 0 18px, #0f1d2b 18px 36px); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">checklist-md</div>
+    <h1>Checklists clear enough to <em>trust.</em></h1>
+    <p>Turn a short JSON file into checklists. Print them or tick them.</p>
+  </div>
+  <img class="card back" src="../../site/shots/clinical.jpg" alt="">
+  <img class="card front" src="../../site/shots/pocket.jpg" alt="">
+  <div class="stripe"></div>
+</body>
+</html>

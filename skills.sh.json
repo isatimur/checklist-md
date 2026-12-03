@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Checklist",
+      "description": "Turn a short JSON file into checklists clear enough to trust.",
+      "skills": ["checklist-md"]
+    }
+  ]
+}

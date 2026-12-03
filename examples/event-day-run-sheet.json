@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/checklist-md/main/schema/checklist-md.schema.json",
+  "kicker": "Lantern Hall · Autumn Fair",
+  "title": "Day-of run sheet",
+  "subtitle": "Saturday. The run lead calls each time out loud and confirms it here.",
+  "mode": "do-confirm",
+  "columns": 1,
+  "theme": "clinical",
+  "paper": "a4",
+  "layout": "sheet",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "Set up",
+      "items": [
+        { "item": "Keys collected, hall unlocked", "response": "07:30" },
+        { "item": "Tables and signs in place", "response": "08:00" },
+        { "item": "Fire exits clear and marked", "response": "08:30", "critical": true },
+        { "item": "First-aid point staffed", "response": "08:45", "critical": true },
+        { "item": "Volunteer briefing", "response": "09:00" }
+      ]
+    },
+    {
+      "title": "Doors open",
+      "items": [
+        { "item": "Doors open, welcome table staffed", "response": "10:00" },
+        { "item": "Cash floats handed out", "response": "10:00" },
+        { "item": "Count of guests in the hall", "response": "EVERY HOUR", "critical": true },
+        { "item": "Raffle tickets on sale", "response": "10:30" }
+      ]
+    },
+    {
+      "title": "Midday",
+      "items": [
+        { "item": "Lunch break rota started", "response": "12:00" },
+        { "item": "Raffle draw on the stage", "response": "13:30" },
+        { "item": "Spills and bins checked", "response": "14:00" }
+      ]
+    },
+    {
+      "title": "Close and pack down",
+      "items": [
+        { "item": "Last call announced", "response": "15:30" },
+        { "item": "Cash counted by two people", "response": "16:00", "critical": true },
+        { "item": "Tables stacked, floor swept", "response": "16:45" },
+        { "item": "Lights off, hall locked", "response": "17:30", "critical": true }
+      ]
+    }
+  ],
+  "signoff": ["Run lead", "Date", "Initials"],
+  "footer": "Lantern Hall and its fair are a fictional example."
+}

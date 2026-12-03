@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/checklist-md/main/schema/checklist-md.schema.json",
+  "kicker": "Marrow & Moss Café",
+  "title": "Open and close the café",
+  "subtitle": "Do each step, then pause and confirm it against this list.",
+  "mode": "do-confirm",
+  "theme": "haccp",
+  "paper": "a4",
+  "layout": "sheet",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "Before the doors open",
+      "items": [
+        { "item": "Espresso machine warm", "response": "93 °C" },
+        { "item": "Grinder test shot", "response": "25–30 s" },
+        { "item": "Fridge temperature logged", "response": "≤ 5 °C", "critical": true },
+        { "item": "Milk and dairy dates checked", "response": "IN DATE", "critical": true },
+        { "item": "Allergen board matches today's menu", "response": "DONE", "critical": true, "note": "Check the soup and the cake of the day." },
+        { "item": "Handwash sink stocked", "response": "SOAP, TOWELS" },
+        { "item": "Till float counted", "response": "£150" },
+        { "item": "Door unlocked, sign turned" }
+      ]
+    },
+    {
+      "title": "During service",
+      "items": [
+        { "item": "Surfaces wiped", "response": "HOURLY" },
+        { "item": "Hot food held above", "response": "63 °C", "critical": true },
+        { "item": "Bins checked", "response": "HALF FULL" },
+        { "item": "Toilets checked and signed", "response": "2-HOURLY" }
+      ]
+    },
+    {
+      "title": "Closing down",
+      "items": [
+        { "item": "Machine backflushed, wands purged" },
+        { "item": "Fridge temperature logged", "response": "≤ 5 °C", "critical": true },
+        { "item": "Open food wrapped and dated", "critical": true },
+        { "item": "Floors swept and mopped" },
+        { "item": "Till cashed up", "response": "BAG + SLIP" },
+        { "item": "Gas off at the wall", "response": "OFF", "critical": true },
+        { "item": "Back door locked, alarm set", "response": "SET" }
+      ]
+    }
+  ],
+  "signoff": ["Name", "Date", "Initials"],
+  "footer": "Marrow & Moss Café is a fictional example."
+}

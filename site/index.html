@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist · Turn a short JSON file into checklists clear enough to trust.</title>
+<meta name="description" content="Turn a short JSON file into checklists clear enough to trust. Print on A4, Letter, pocket A5 or a laminated card, or tick them on screen. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/checklist-md/">
+<meta name="theme-color" content="#0f1d2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Checklist">
+<meta property="og:description" content="Turn a short JSON file into checklists clear enough to trust.">
+<meta property="og:url" content="https://isatimur.github.io/checklist-md/">
+<meta property="og:image" content="https://isatimur.github.io/checklist-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Checklist: a cockpit pocket checklist and a clinical sheet, with the line: Turn a short JSON file into checklists clear enough to trust.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="checklist-md home"><span class="tick" aria-hidden="true"></span>checklist-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#outputs">Outputs</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/checklist-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Checklists clear enough to <em>trust.</em></h1>
+        <p class="lede">Turn a short JSON file into a checklist with sections, challenge and response, critical marks and sign-off lines. Print it on paper or tick it on screen.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/small-aircraft-preflight-cockpit.html">See a pocket card</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/checklist-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/cafe-opening-closing-clinical.html"><img src="shots/clinical.jpg" width="1588" height="2246" alt="An A4 café opening and closing checklist in the clinical theme: teal section bands, dot leaders and red bars on critical items"></a>
+        <a class="sheet sheet-front" href="examples/small-aircraft-preflight-cockpit.html"><img src="shots/pocket.jpg" width="1120" height="1588" alt="A pocket A5 preflight checklist in the cockpit theme: amber type on black with warning triangles. A fictional aircraft, for illustration only"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="leaders">
+        <li><span class="ck" aria-hidden="true"></span><span class="l">Tell your agent what you check</span><span class="dots" aria-hidden="true"></span><span class="r">Plain words</span></li>
+        <li><span class="ck" aria-hidden="true"></span><span class="l">It writes and validates a small JSON file</span><span class="dots" aria-hidden="true"></span><span class="r">One file</span></li>
+        <li><span class="ck" aria-hidden="true"></span><span class="l">You pick a theme and print or tick it</span><span class="dots" aria-hidden="true"></span><span class="r">HTML, PDF</span></li>
+      </ol>
+      <p class="ask">“Make a pocket checklist for opening the café. Fridge at 5 degrees or below is critical. Two people sign off.”</p>
+      <p class="note">The skill never invents steps. It uses the items you give it, and asks when something is missing.</p>
+    </div>
+  </section>
+
+  <section id="outputs" class="outputs" aria-labelledby="outputs-title">
+    <div class="wrap">
+      <h2 id="outputs-title">Four ways to use one file</h2>
+      <div class="out-grid">
+        <article class="out">
+          <img src="shots/swiss.jpg" width="1588" height="2246" loading="lazy" alt="An A4 checklist in the Swiss theme: a light oversized title, hanging numerals, red marks on critical items">
+          <h3>Sheet</h3>
+          <p>One page on A4 or US Letter. Long lists flow into two columns. The text shrinks to fit, never past the point of reading.</p>
+        </article>
+        <article class="out">
+          <img src="shots/pocket.jpg" width="1120" height="1588" loading="lazy" alt="A pocket A5 kneeboard checklist in the cockpit theme with a boxed warning that the example is fictional">
+          <h3>Pocket</h3>
+          <p>A5 for a kneeboard, a belt or a jacket pocket. Same file, smaller page, text sized for hand-held use.</p>
+        </article>
+        <article class="out">
+          <div class="duo"><img src="shots/card-front.jpg" width="1120" height="1588" loading="lazy" alt="Front of a two-sided camping card in the field guide theme"><img src="shots/card-back.jpg" width="1120" height="1588" loading="lazy" alt="Back of the camping card with the sign-off lines"></div>
+          <h3>Laminated card</h3>
+          <p>Front and back, split between sections. Print it, laminate it, keep it in the box.</p>
+        </article>
+        <article class="out">
+          <img src="shots/interactive.jpg" width="1520" height="2360" loading="lazy" alt="The interactive version of a new-hire checklist with eight items ticked and a progress bar reading 8 of 18 done">
+          <h3>Interactive</h3>
+          <p>Working checkboxes saved in the browser with localStorage. No network, no account. A progress bar and a reset button.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="themes-sec" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type and layout. Every image is real output from the engine. Open one to see the page.</p>
+      <div class="themes">
+        <figure><a href="examples/cafe-opening-closing-cockpit.html"><img src="shots/cockpit.jpg" width="1588" height="2246" loading="lazy" alt="Cockpit theme: amber monospace on black with inverted section bars and warning triangles"></a><figcaption><b>cockpit</b> Amber on black, like an avionics panel.</figcaption></figure>
+        <figure><a href="examples/cafe-opening-closing-clinical.html"><img src="shots/clinical.jpg" width="1588" height="2246" loading="lazy" alt="Clinical theme: white page, teal bands, red bars on critical steps"></a><figcaption><b>clinical</b> A hospital safety sheet.</figcaption></figure>
+        <figure><a href="examples/cafe-opening-closing-fieldguide.html"><img src="shots/fieldguide.jpg" width="1588" height="2246" loading="lazy" alt="Field guide theme: forest ink on lichen white, slab headings and trail-marker circles"></a><figcaption><b>fieldguide</b> A naturalist's handbook.</figcaption></figure>
+        <figure><a href="examples/cafe-opening-closing-swiss.html"><img src="shots/swiss.jpg" width="1588" height="2246" loading="lazy" alt="Swiss theme: a light oversized title, hairlines and one red"></a><figcaption><b>swiss</b> Minimal. Hairlines and one red.</figcaption></figure>
+        <figure><a href="examples/cafe-opening-closing-haccp.html"><img src="shots/haccp.jpg" width="1588" height="2246" loading="lazy" alt="Kitchen HACCP theme: black title band with a hazard stripe, green section bars and yellow critical rows"></a><figcaption><b>haccp</b> A kitchen wall sheet.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="examples" aria-labelledby="ex-title">
+    <div class="wrap">
+      <h2 id="ex-title">Examples</h2>
+      <p class="section-lede">Five fictional checklists. Each opens as a print page and as a live one you can tick.</p>
+      <ul class="leaders ex-list">
+        <li><span class="l">Café opening and closing</span><span class="dots" aria-hidden="true"></span><span class="r"><a href="examples/cafe-opening-closing-haccp.html">print</a> · <a href="examples/cafe-opening-closing-interactive.html">tick</a></span></li>
+        <li><span class="l">Camping packing card</span><span class="dots" aria-hidden="true"></span><span class="r"><a href="examples/camping-packing-fieldguide.html">print</a> · <a href="examples/camping-packing-interactive.html">tick</a></span></li>
+        <li><span class="l">New-hire onboarding</span><span class="dots" aria-hidden="true"></span><span class="r"><a href="examples/new-hire-onboarding-swiss.html">print</a> · <a href="examples/new-hire-onboarding-interactive.html">tick</a></span></li>
+        <li><span class="l">Small aircraft preflight (fiction)</span><span class="dots" aria-hidden="true"></span><span class="r"><a href="examples/small-aircraft-preflight-cockpit.html">print</a> · <a href="examples/small-aircraft-preflight-interactive.html">tick</a></span></li>
+        <li><span class="l">Event day-of run sheet</span><span class="dots" aria-hidden="true"></span><span class="r"><a href="examples/event-day-run-sheet-clinical.html">print</a> · <a href="examples/event-day-run-sheet-interactive.html">tick</a></span></li>
+      </ul>
+      <p class="note warn">The aircraft example is fiction for illustration. It is not a real aircraft or a real procedure. Never use it for real flight.</p>
+    </div>
+  </section>
+
+  <section id="install" class="install-sec" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/checklist-md
+/plugin install checklist-md@checklist-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/checklist-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/checklist-md render checklist.json --out checklist.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export uses Playwright when you have it.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="tick" aria-hidden="true"></span>checklist-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/checklist-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

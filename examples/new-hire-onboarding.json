@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/checklist-md/main/schema/checklist-md.schema.json",
+  "kicker": "Plumleaf Studio · People",
+  "title": "New hire onboarding",
+  "subtitle": "One owner for each step. Tick it when it is done, not when it is started.",
+  "mode": "do-confirm",
+  "theme": "swiss",
+  "paper": "letter",
+  "layout": "sheet",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "Before day one",
+      "items": [
+        { "item": "Signed offer on file", "response": "PEOPLE" },
+        { "item": "Laptop set up and tested", "response": "IT" },
+        { "item": "Accounts created", "response": "IT", "note": "Email, chat, calendar and the shared drive." },
+        { "item": "Desk and badge ready", "response": "OFFICE" },
+        { "item": "Welcome message sent", "response": "MANAGER" }
+      ]
+    },
+    {
+      "title": "Day one",
+      "items": [
+        { "item": "Greet at the door at 09:30", "response": "MANAGER" },
+        { "item": "Tour and fire exits shown", "response": "OFFICE", "critical": true },
+        { "item": "Safety and data rules read", "response": "NEW HIRE", "critical": true },
+        { "item": "Team lunch", "response": "TEAM" },
+        { "item": "First-week plan agreed", "response": "MANAGER" }
+      ]
+    },
+    {
+      "title": "First week",
+      "items": [
+        { "item": "Meet each teammate for 20 minutes", "response": "NEW HIRE" },
+        { "item": "Read the style guide", "response": "NEW HIRE" },
+        { "item": "Ship one small change", "response": "BUDDY" },
+        { "item": "Friday check-in", "response": "MANAGER" }
+      ]
+    },
+    {
+      "title": "First month",
+      "items": [
+        { "item": "Goals for the quarter written down", "response": "MANAGER" },
+        { "item": "Payroll and benefits confirmed", "response": "PEOPLE", "critical": true },
+        { "item": "Feedback on onboarding collected", "response": "PEOPLE" },
+        { "item": "Probation review booked", "response": "MANAGER" }
+      ]
+    }
+  ],
+  "signoff": ["New hire", "Manager", "Date"],
+  "footer": "Plumleaf Studio is a fictional example."
+}

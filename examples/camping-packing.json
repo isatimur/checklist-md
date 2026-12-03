@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/checklist-md/main/schema/checklist-md.schema.json",
+  "kicker": "Weekend trip · two adults, one dog",
+  "title": "Camping packing card",
+  "subtitle": "Read each line, then pack the item. Laminate this card and keep it in the box.",
+  "mode": "read-do",
+  "theme": "fieldguide",
+  "paper": "a5",
+  "layout": "card",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "Shelter",
+      "items": [
+        { "item": "Tent, poles and fly", "response": "1 BAG" },
+        { "item": "Footprint groundsheet" },
+        { "item": "Pegs and guy lines", "response": "12 PEGS" },
+        { "item": "Mallet" },
+        { "item": "Repair tape" }
+      ]
+    },
+    {
+      "title": "Sleep",
+      "items": [
+        { "item": "Sleeping bags", "response": "2" },
+        { "item": "Sleeping mats", "response": "2" },
+        { "item": "Pillows or stuff sacks", "response": "2" },
+        { "item": "Dog bed and blanket" }
+      ]
+    },
+    {
+      "title": "Cook and eat",
+      "items": [
+        { "item": "Stove and gas canister", "critical": true, "note": "Shake the canister: is it half full or more?" },
+        { "item": "Lighter and matches", "response": "2 WAYS" },
+        { "item": "Pan, pot and kettle" },
+        { "item": "Plates, mugs, cutlery", "response": "2 SETS" },
+        { "item": "Bin bags" }
+      ]
+    },
+    {
+      "title": "Stay safe",
+      "items": [
+        { "item": "First-aid kit", "critical": true },
+        { "item": "Headtorches and spare batteries", "response": "2 + 4", "critical": true },
+        { "item": "Paper map and compass", "critical": true },
+        { "item": "Phone power bank", "response": "CHARGED" },
+        { "item": "Tell someone the plan", "response": "DONE", "critical": true }
+      ]
+    },
+    {
+      "title": "Wear and carry",
+      "items": [
+        { "item": "Rain jackets", "response": "2" },
+        { "item": "Warm layer each" },
+        { "item": "Spare socks", "response": "2 PAIRS" },
+        { "item": "Water bottles", "response": "2 × 1 L" },
+        { "item": "Dog lead and treats" }
+      ]
+    }
+  ],
+  "signoff": ["Packed by", "Date"],
+  "footer": "A fictional example. Side one is the front; turn over for side two."
+}
