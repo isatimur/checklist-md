@@ -119,3 +119,11 @@ Tell the user the output paths, the theme, the paper and layout, and any warning
 - **A response wraps or is cut.** Responses are short on purpose (40 characters). Move detail into the item `note`.
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
+
+## Related skills
+
+When the job grows past checklist-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/checklist-md.
+
+- `planner-md`, when the tasks need dates in a planner: `/plugin install planner-md@artifacts`
+- `manual-md`, when the steps need a full manual: `/plugin install manual-md@artifacts`
+- `household-md`, when the lists go into a home binder: `/plugin install household-md@artifacts`
